@@ -1,0 +1,22 @@
+# Виртуальные окружения
+venv/
+env/
+.venv/
+
+# Кэш интерпретатора Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Файлы настроек и кэша PyCharm
+.idea/
+.DS_Store
+*.iml
+
+# Логи и базы данных
+*.log
+*.sqlite3
+
+# Файлы с чувствительными данными (пароли, ключи API)
+.env
+secrets.py

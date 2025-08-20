@@ -1,0 +1,12 @@
+# Calculator Tests - Задание 24.2.4
+
+Проект для тестирования калькулятора с использованием pytest.
+
+## 📁 Структура проекта
+- `app/calculator.py` - класс калькулятора
+- `tests/test_calculator.py` - тесты
+- `requirements.txt` - зависимости
+
+## 🚀 Установка
+```bash
+pip install -r requirements.txt
